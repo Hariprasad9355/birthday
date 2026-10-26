@@ -1,1 +1,55 @@
-<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Happy Birthday Nana</title><link rel='stylesheet' href='style.css'></head><body><div class='card'><h1>🎉 Happy Birthday Nana ❤️</h1><h2>Sreelatha</h2><p>Dear Sreelatha,<br>Every moment with you is special. Happy Birthday! ❤️</p><h3>Together Since</h3><p id='timer'></p></div><script src='script.js'></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS S3 and CloudFront Deployment Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>AWS S3 + CloudFront</h1>
+        <p>Static Website Hosting and Deployment Lab</p>
+        <span class="status">DevOps Practical Project</span>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Project Objective</h2>
+            <p>Deploy a static website using Amazon S3 and distribute content
+            globally through Amazon CloudFront.</p>
+        </section>
+
+        <section class="card">
+            <h2>AWS Components</h2>
+            <ul>
+                <li>Amazon S3 — static website files</li>
+                <li>Amazon CloudFront — content delivery and HTTPS</li>
+                <li>IAM and S3 bucket policies — access control</li>
+                <li>CloudWatch and CloudTrail — monitoring and auditing</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Deployment Checklist</h2>
+            <label><input type="checkbox"> Create an S3 bucket</label>
+            <label><input type="checkbox"> Upload website files</label>
+            <label><input type="checkbox"> Configure CloudFront</label>
+            <label><input type="checkbox"> Validate HTTPS access</label>
+            <label><input type="checkbox"> Troubleshoot access and caching</label>
+        </section>
+
+        <section class="card">
+            <h2>Troubleshooting Notes</h2>
+            <p><strong>403 Forbidden:</strong> Check origin access and bucket policy.</p>
+            <p><strong>404 Not Found:</strong> Verify the object key and default root object.</p>
+            <p><strong>Stale content:</strong> Check CloudFront caching and invalidation.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>AWS DevOps Practice Lab | S3 • CloudFront • Monitoring</p>
+    </footer>
+</body>
+</html>
